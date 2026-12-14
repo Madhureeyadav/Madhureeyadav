@@ -12,7 +12,6 @@ Building modern, responsive and user-friendly web applications.
 ### 👩‍💻 About Me
 
 - 💻 Frontend Developer passionate about web development
-- 🌱 Currently learning Next.js, Node.js and Java
 - 🚀 Interested in building scalable web applications
 - 🎯 Focused on improving my coding skills
 - 🤝 Open to collaborating on exciting projects
@@ -31,7 +30,8 @@ Building modern, responsive and user-friendly web applications.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,java,SpringBoot,mysql,mongodb,java,git,github,Docker&theme=dark" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,spring,mysql,mongodb,java,git,github,docker&theme=dark" />
 
 </div>
 
