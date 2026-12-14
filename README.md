@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Madhuree Yadav</h1>
 
-<h3 align="center">Frontend Developer | React.js | JavaScript| Backend Developer</h3>
+<h3 align="center">Frontend Developer | React.js | JavaScript| FullStack Developer </h3>
 
 <p align="center">
 Building modern, responsive and user-friendly web applications.
