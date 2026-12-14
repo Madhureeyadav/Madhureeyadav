@@ -31,7 +31,7 @@ Building modern, responsive and user-friendly web applications.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,mysql,mongodb,java,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,java,SpringBoot,mysql,mongodb,java,git,github,Docker&theme=dark" />
 
 </div>
 
