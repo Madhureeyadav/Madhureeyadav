@@ -11,27 +11,50 @@ Building modern, responsive and user-friendly web applications.
 
 ### 👩‍💻 About Me
 
-- 💻 Frontend Developer passionate about web development
-- 🚀 Interested in building scalable web applications
-- 🎯 Focused on improving my coding skills
-- 🤝 Open to collaborating on exciting projects
+💻 Full Stack Developer | React.js | Node.js  
+⚛️ Building modern & scalable web applications  
+🚀 Exploring Java, Spring Boot & backend development  
+🌱 Always learning, building & growing
 
-### 🛠️ Tech Stack
 
+### 💻 Tech Stack
+
+**Frontend**
 - HTML5, CSS3, JavaScript
 - React.js, Next.js
 - Tailwind CSS, Bootstrap
-- Node.js, Express.js,
-- Java, Spring Boot, Spring mvc, Spring Security, Spring AOP, Learning Spring AI
-- MySQL, MongoDB
-- Git, GitHub, Docker
 
-### 🛠️ Tech Stack
+**CMS & E-commerce**
+- WordPress
+- Custom WordPress Theme Development
+- Custom Plugin Development
+- Elementor
+- Shopify
+- Shopify Liquid
+
+**Backend**
+- Node.js, Express.js
+- Java, Spring Boot, Spring MVC
+- Spring Security, Spring AOP
+
+**Database**
+- MySQL, MongoDB
+
+**Tools & DevOps**
+- Git, GitHub
+- Docker
+
 
 <div align="center">
 
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,spring,mysql,mongodb,java,git,github,docker&theme=dark" />
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,wordpress,php,shopify,java,spring,mysql,mongodb,git,github,docker&theme=dark" />
+
+</div>
+
 
 </div>
 
