@@ -51,9 +51,17 @@ Building modern, responsive and user-friendly web applications.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,wordpress,php,shopify,java,spring,mysql,mongodb,git,github,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,nodejs,express,wordpress,php,java,spring,mysql,mongodb,git,github,docker&theme=dark" />
 
 </div>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shopify%20Liquid-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Custom%20Plugins-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/Theme%20Development-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+</p>
+
 
 
 </div>
